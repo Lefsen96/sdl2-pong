@@ -1,0 +1,18 @@
+Start testing: May 09 09:56 CEST
+----------------------------------------------------------
+1/1 Testing: vec2_tests
+1/1 Test: vec2_tests
+Command: "/home/brage/CppProjects/sdl2-pong/build/vec2_tests"
+Directory: /home/brage/CppProjects/sdl2-pong/build
+"vec2_tests" start time: May 09 09:56 CEST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"vec2_tests" end time: May 09 09:56 CEST
+"vec2_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: May 09 09:56 CEST

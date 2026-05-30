@@ -1,0 +1,44 @@
+[
+{
+  "directory": "/home/brage/CppProjects/sdl2-pong/build",
+  "command": "/usr/bin/g++  -I/home/brage/CppProjects/sdl2-pong/include -isystem /usr/include/SDL2 -g -o CMakeFiles/pong.dir/src/Vec2.cpp.o -c /home/brage/CppProjects/sdl2-pong/src/Vec2.cpp",
+  "file": "/home/brage/CppProjects/sdl2-pong/src/Vec2.cpp",
+  "output": "CMakeFiles/pong.dir/src/Vec2.cpp.o"
+},
+{
+  "directory": "/home/brage/CppProjects/sdl2-pong/build",
+  "command": "/usr/bin/g++  -I/home/brage/CppProjects/sdl2-pong/include -isystem /usr/include/SDL2 -g -o CMakeFiles/pong.dir/src/ball.cpp.o -c /home/brage/CppProjects/sdl2-pong/src/ball.cpp",
+  "file": "/home/brage/CppProjects/sdl2-pong/src/ball.cpp",
+  "output": "CMakeFiles/pong.dir/src/ball.cpp.o"
+},
+{
+  "directory": "/home/brage/CppProjects/sdl2-pong/build",
+  "command": "/usr/bin/g++  -I/home/brage/CppProjects/sdl2-pong/include -isystem /usr/include/SDL2 -g -o CMakeFiles/pong.dir/src/collision.cpp.o -c /home/brage/CppProjects/sdl2-pong/src/collision.cpp",
+  "file": "/home/brage/CppProjects/sdl2-pong/src/collision.cpp",
+  "output": "CMakeFiles/pong.dir/src/collision.cpp.o"
+},
+{
+  "directory": "/home/brage/CppProjects/sdl2-pong/build",
+  "command": "/usr/bin/g++  -I/home/brage/CppProjects/sdl2-pong/include -isystem /usr/include/SDL2 -g -o CMakeFiles/pong.dir/src/game.cpp.o -c /home/brage/CppProjects/sdl2-pong/src/game.cpp",
+  "file": "/home/brage/CppProjects/sdl2-pong/src/game.cpp",
+  "output": "CMakeFiles/pong.dir/src/game.cpp.o"
+},
+{
+  "directory": "/home/brage/CppProjects/sdl2-pong/build",
+  "command": "/usr/bin/g++  -I/home/brage/CppProjects/sdl2-pong/include -isystem /usr/include/SDL2 -g -o CMakeFiles/pong.dir/src/main.cpp.o -c /home/brage/CppProjects/sdl2-pong/src/main.cpp",
+  "file": "/home/brage/CppProjects/sdl2-pong/src/main.cpp",
+  "output": "CMakeFiles/pong.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/brage/CppProjects/sdl2-pong/build",
+  "command": "/usr/bin/g++  -I/home/brage/CppProjects/sdl2-pong/include -g -o CMakeFiles/vec2_tests.dir/tests/test_vec2.cpp.o -c /home/brage/CppProjects/sdl2-pong/tests/test_vec2.cpp",
+  "file": "/home/brage/CppProjects/sdl2-pong/tests/test_vec2.cpp",
+  "output": "CMakeFiles/vec2_tests.dir/tests/test_vec2.cpp.o"
+},
+{
+  "directory": "/home/brage/CppProjects/sdl2-pong/build",
+  "command": "/usr/bin/g++  -I/home/brage/CppProjects/sdl2-pong/include -g -o CMakeFiles/vec2_tests.dir/src/Vec2.cpp.o -c /home/brage/CppProjects/sdl2-pong/src/Vec2.cpp",
+  "file": "/home/brage/CppProjects/sdl2-pong/src/Vec2.cpp",
+  "output": "CMakeFiles/vec2_tests.dir/src/Vec2.cpp.o"
+}
+]
