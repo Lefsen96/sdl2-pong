@@ -1,1 +1,0 @@
-/usr/bin/g++ -g CMakeFiles/vec2_tests.dir/tests/test_vec2.cpp.o CMakeFiles/vec2_tests.dir/src/Vec2.cpp.o -o vec2_tests 

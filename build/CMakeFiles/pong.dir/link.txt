@@ -1,1 +1,0 @@
-/usr/bin/g++ -g CMakeFiles/pong.dir/src/Vec2.cpp.o CMakeFiles/pong.dir/src/ball.cpp.o CMakeFiles/pong.dir/src/collision.cpp.o CMakeFiles/pong.dir/src/game.cpp.o CMakeFiles/pong.dir/src/main.cpp.o -o pong  /usr/lib/x86_64-linux-gnu/libSDL2.so 

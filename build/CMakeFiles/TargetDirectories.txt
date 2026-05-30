@@ -1,5 +1,0 @@
-/home/brage/CppProjects/sdl2-pong/build/CMakeFiles/pong.dir
-/home/brage/CppProjects/sdl2-pong/build/CMakeFiles/vec2_tests.dir
-/home/brage/CppProjects/sdl2-pong/build/CMakeFiles/test.dir
-/home/brage/CppProjects/sdl2-pong/build/CMakeFiles/edit_cache.dir
-/home/brage/CppProjects/sdl2-pong/build/CMakeFiles/rebuild_cache.dir
